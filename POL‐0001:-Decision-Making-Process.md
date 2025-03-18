@@ -1,5 +1,3 @@
-# POL-0001 Decision Making Process
-
 **Author:** Pierre Fouilloux (@pfouilloux)
 
 ![Accepted](https://img.shields.io/badge/status-accepted-green)
