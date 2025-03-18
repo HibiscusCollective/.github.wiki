@@ -482,11 +482,11 @@ jobs:
 
 ## Related Decisions
 
-* [[ADR‐0001:-Primary-Programming-Language]]
-* [[ADR‐0002:-Linting-and-Formatting-Standards]]
-* [[ADR‐0007:-Continuous-Integration-and-Deployment]]
-* [[ADR‐0009:-Workspace-Management]]
-* [[ADR‐0011:-Documentation-Style]]
+* [[ADR‐0001: Primary Programming Language]]
+* [[ADR‐0002: Linting and Formatting Standards]]
+* [[ADR‐0007: Continuous Integration and Deployment]]
+* [[ADR‐0009: Workspace Management]]
+* [[ADR‐0011: Documentation Style]]
 
 ## External References
 

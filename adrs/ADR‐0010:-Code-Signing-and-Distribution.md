@@ -202,9 +202,9 @@ Setting up a dedicated server for binary distribution and updates.
 
 ## Related Decisions
 
-* [[ADR‐0001:-Primary-Programming-Language]]
-* [[ADR‐0004:-Release-Management]]
-* [[ADR‐0005:-Security-Vulnerability-Scanning-Tools]]
-* [[ADR‐0006:-Supply-Chain-Security-and-License-Compliance]]
-* [[ADR‐0007:-Continuous-Integration-and-Deployment]]
-* [[ADR‐0009:-Workspace-Management]]
+* [[ADR‐0001: Primary Programming Language]]
+* [[ADR‐0004: Release Management]]
+* [[ADR‐0005: Security Vulnerability Scanning Tools]]
+* [[ADR‐0006: Supply Chain Security and License Compliance]]
+* [[ADR‐0007: Continuous Integration and Deployment]]
+* [[ADR‐0009: Workspace Management]]

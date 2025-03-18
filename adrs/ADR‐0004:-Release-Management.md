@@ -237,4 +237,4 @@ module.exports = {
 
 ### Related Decisions
 
-* [[ADR‐0010:-Code-Signing-and-Distribution]]
+* [[ADR‐0010: Code Signing and Distribution]]

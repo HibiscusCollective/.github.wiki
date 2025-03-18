@@ -92,6 +92,6 @@ Organizational projects will implement:
 
 ## More Information
 
-* [[ADR‐0001:-Primary-Programming-Language]]
-* [[ADR‐0002:-Linting-and-Formatting-Standards]]
-* [[ADR‐0004:-Release-Management]]
+* [[ADR‐0001: Primary Programming Language]]
+* [[ADR‐0002: Linting and Formatting Standards]]
+* [[ADR‐0004: Release Management]]

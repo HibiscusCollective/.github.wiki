@@ -331,9 +331,9 @@ We will work toward [OpenChain](https://www.openchainproject.org/) compliance as
 
 ### Related Decisions
 
-* [[ADR‐0001:-Primary-Programming-Language]]
-* [[ADR‐0004:-Release-Management]]
-* [[ADR‐0005:-Security-Vulnerability-Scanning-Tools]]
+* [[ADR‐0001: Primary Programming Language]]
+* [[ADR‐0004: Release Management]]
+* [[ADR‐0005: Security Vulnerability Scanning Tools]]
 
 ### External References
 

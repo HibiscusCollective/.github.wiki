@@ -359,7 +359,7 @@ fn main() {
 
 ### Related Decisions
 
-* [[ADR‐0001:-Primary-Programming-Language]]
-* [[ADR‐0002:-Linting-and-Formatting-Standards]]
-* [[ADR‐0008:-Package-Management-and-Documentation]]
-* [[ADR‐0010:-Code-Signing-and-Distribution]]
+* [[ADR‐0001: Primary Programming Language]]
+* [[ADR‐0002: Linting and Formatting Standards]]
+* [[ADR‐0008: Package Management and Documentation]]
+* [[ADR‐0010: Code Signing and Distribution]]
