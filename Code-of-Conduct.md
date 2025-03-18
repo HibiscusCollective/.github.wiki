@@ -1,4 +1,4 @@
-# Code of Conduct :construction: WIP :construction:
+# :construction: WIP :construction:
 
 In a nutshell it boils down to these ideas/values:
 
