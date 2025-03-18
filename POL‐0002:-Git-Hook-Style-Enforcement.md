@@ -1,5 +1,3 @@
-# Git Hook Style Enforcement - POL-0002
-
 **Authors**: Pierre Fouilloux (@pfouilloux)
 
 ![Accepted](https://img.shields.io/badge/status-accepted-green)
