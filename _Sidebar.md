@@ -1,4 +1,9 @@
-# Decisions
+# Sections
+
+* [Code of Conduct](CODE_OF_CONDUCT.md)
+* [Contributing](CONTRIBUTING.md)
+* [Security](SECURITY.md)
+* [Governance](GOVERNANCE.md)
 
 ## Policies
 
