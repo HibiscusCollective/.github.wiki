@@ -13,7 +13,7 @@
 ## ADRs
 
 * [[ADR‐0001: Primary Programming Language]]
-* [[ADR-0002: Linting and Formatting Standards]]
+* [[ADR‐0002: Linting and Formatting Standards]]
 * [[ADR-0003: Quality and Testing Tools]]
 * [[ADR-0004: Release Management]]
 * [[ADR-0005: Security Vulnerability Scanning Tools]]
