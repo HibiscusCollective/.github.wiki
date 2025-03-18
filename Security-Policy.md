@@ -1,5 +1,3 @@
-# Security Policy
-
 The recommended way to report a security vulnerability is to [privately report it via GitHub](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability#privately-reporting-a-security-vulnerability).
 This allows us to review the vulnerability and plan our mitigation and communication strategy to minimise the risk of it being exploited.
 While full transparency is desirable, there is a risk inherent in disclosing an unpatched vulnerability that it will be exploited before we can mitigate it.
