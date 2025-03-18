@@ -1,5 +1,3 @@
-# **ADR-0008** Package Management and Documentation Standards
-
 **Author**: @pfouilloux
 
 ![Accepted](https://img.shields.io/badge/status-accepted-success) ![6 Mar 2025](https://img.shields.io/badge/Date-06_Mar_2025-lightblue)

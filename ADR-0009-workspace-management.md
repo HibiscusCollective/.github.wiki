@@ -1,5 +1,3 @@
-# **ADR-0009** Workspace Management Standards
-
 **Author**: @pfouilloux
 
 ![Accepted](https://img.shields.io/badge/status-accepted-success) ![13 March 2025](https://img.shields.io/badge/Date-13_Mar_2025-lightblue)
