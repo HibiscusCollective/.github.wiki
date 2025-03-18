@@ -1,4 +1,4 @@
-# Contributing :construction: WIP :construction:
+# :construction: WIP :construction:
 
 If you're so inclined, please feel free to fork one of the repositories and fix something that's bugging you, pick up an open ticket, design a logo or some icons, write some docs, any contribution is really appreciated.
 That said, prior to investing your time and effort, please reach out on the github issues, or project discussions so we know someone's looking at that ticket and don't double up.
