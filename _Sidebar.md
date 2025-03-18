@@ -2,7 +2,7 @@
 
 * [Code of Conduct](Code-of-Conduct)
 * [Contributing](Contributing)
-* [Security](Security)
+* [Security](Security-Policy)
 * [Governance](Governance)
 
 ## Policies
