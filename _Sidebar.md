@@ -1,9 +1,9 @@
 # Sections
 
-* [Code of Conduct](Code-of-Conduct.md)
-* [Contributing](CONTRIBUTING.md)
-* [Security](SECURITY.md)
-* [Governance](GOVERNANCE.md)
+* [Code of Conduct](Code-of-Conduct)
+* [Contributing](Contributing)
+* [Security](Security)
+* [Governance](Governance)
 
 ## Policies
 
