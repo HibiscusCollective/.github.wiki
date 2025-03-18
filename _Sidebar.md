@@ -2,8 +2,8 @@
 
 ## Policies
 
-* [Decision Making Process](/policies/POL-0001-decision-making-process)
-* [Git Hook Style Enforcement](/policies/POL-0002-git-hook-style-enforcement)
+* [Decision Making Process](policies/POL-0001-decision-making-process)
+* [Git Hook Style Enforcement](policies/POL-0002-git-hook-style-enforcement)
 
 ## ADRs
 
