@@ -8,5 +8,5 @@ It leans towards game development but that's not the only thing we're keen to wo
 
 * [Code of Conduct](Code-of-Conduct)
 * [Contributing](Contributing)
-* [Security](Security)
+* [Security](Security-Policy)
 * [Governance](Governance)
