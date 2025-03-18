@@ -7,7 +7,7 @@
 
 ## ADRs
 
-* [ADR-0001: Primary Programming Language](ADR-0001-primary-programming-language.md)
+* [[ADR-0001 Primary Programming Language]]
 * [ADR-0002: Linting and Formatting Standards](ADR-0002-linting-and-formatting-standards.md)
 * [ADR-0003: Quality and Testing Tools](ADR-0003-quality-and-testing-tools.md)
 * [ADR-0004: Release Management](ADR-0004-release-management.md)
