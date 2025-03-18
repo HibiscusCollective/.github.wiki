@@ -1,4 +1,4 @@
-# Sections
+# [[Home]]
 
 * [Code of Conduct](Code-of-Conduct)
 * [Contributing](Contributing)
