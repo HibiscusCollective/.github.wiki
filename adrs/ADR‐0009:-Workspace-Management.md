@@ -213,11 +213,11 @@ A programmable CI/CD engine that runs pipelines in containers.
 
 ### Related Decisions
 
-* [**ADR-0001**: Primary Programming Language](adr-0001-primary-programming-language.md)
-* [**ADR-0002**: Code Quality Standards](adr-0002-linting-and-formatting-standards.md)
-* [**ADR-0003**: Testing Standards](adr-0003-quality-and-testing-tools.md)
-* [**ADR-0004**: Release Management Standards](adr-0004-release-management.md)
-* [**ADR-0005**: Security Vulnerability Scanning Standards](adr-0005-security-vulnerability-scanning-tools.md)
-* [**ADR-0006**: Supply Chain Security and License Compliance Standards](adr-0006-supply-chain-security-and-license-compliance.md)
-* [**ADR-0007**: Continuous Integration and Deployment Standards](adr-0007-continuous-integration-and-deployment.md)
-* [**ADR-0008**: Package Management and Documentation Standards](adr-0008-package-management-and-documentation.md)
+* [[ADR‐0001:-Primary-Programming-Language]]
+* [[ADR‐0002:-Linting-and-Formatting-Standards]]
+* [[ADR‐0003:-Quality-and-Testing-Standards]]
+* [[ADR‐0004:-Release-Management]]
+* [[ADR‐0005:-Security-Vulnerability-Scanning-Tools]]
+* [[ADR‐0006:-Supply-Chain-Security-and-License-Compliance]]
+* [[ADR‐0007:-Continuous-Integration-and-Deployment]]
+* [[ADR‐0008:-Package-Management-and-Documentation]]

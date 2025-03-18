@@ -66,7 +66,3 @@ remotes:
 
 - Weekly automated scan for lefthook configs org wide
 - PR validation in CI/CD
-
-## Reference Documents
-
-- [**ADR-0001** Git hook manager selection](https://github.com/HibiscusCollective/adrs/blob/main/ADR-0001-git-hook-manager-selection.md)

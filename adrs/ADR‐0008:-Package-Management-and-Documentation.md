@@ -480,7 +480,15 @@ jobs:
 * **Detailed troubleshooting guides** for common issues with package managers and git hooks.
 * **Regular review of tool effectiveness** and willingness to adapt if better alternatives emerge.
 
-### External References
+## Related Decisions
+
+* [[ADR‐0001:-Primary-Programming-Language]]
+* [[ADR‐0002:-Linting-and-Formatting-Standards]]
+* [[ADR‐0007:-Continuous-Integration-and-Deployment]]
+* [[ADR‐0009:-Workspace-Management]]
+* [[ADR‐0011:-Documentation-Style]]
+
+## External References
 
 * [Mise-en-place Documentation](https://mise.jdx.dev/)
 * [Rust Cargo Documentation](https://doc.rust-lang.org/cargo/)
@@ -491,11 +499,3 @@ jobs:
 * [Bun vs Node.js Comparison](https://bun.sh/docs/runtime/nodejs-apis)
 * [Git Hooks Documentation](https://git-scm.com/docs/githooks)
 * [Documentation as Code Best Practices](https://www.writethedocs.org/guide/docs-as-code/)
-
-## Related Decisions
-
-* [ADR-0001: Primary Programming Language](adr-0001-primary-programming-language.md)
-* [ADR-0002: Linting and Formatting Tools](adr-0002-linting-and-formatting-tools.md)
-* [ADR-0007: Continuous Integration and Deployment](adr-0007-continuous-integration-and-deployment.md)
-* [ADR-0009: Workspace Management](adr-0009-workspace-management.md)
-* [ADR-0012: Documentation Style](adr-0012-doc-style.md)

@@ -237,6 +237,4 @@ module.exports = {
 
 ### Related Decisions
 
-* [**ADR-0010** Code Signing](adr-0010-code-signing.md)
-* [**ADR-0016** Security Architecture](adr-0016-security-architecture.md)
-* [**ADR-0017** Performance Requirements](adr-0017-performance-requirements.md)
+* [[ADR‐0010:-Code-Signing-and-Distribution]]

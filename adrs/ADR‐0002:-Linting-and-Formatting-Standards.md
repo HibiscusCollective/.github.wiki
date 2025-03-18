@@ -86,5 +86,5 @@ Implementation will be verified by:
 
 ## More Information
 
-* [**ADR-0001** Primary Programming Language](adr-0001-primary-programming-language.md)
-* [**ADR-0003** Quality and Testing Tools](adr-0003-quality-and-testing-tools.md)
+* [[ADR‐0001:-Primary-Programming-Language]]
+* [[ADR‐0003:-Quality-and-Testing-Standards]]

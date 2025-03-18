@@ -382,15 +382,15 @@ To ensure consistency between local development and CI environments, we will pro
 
 ## Related Decisions
 
-* [**ADR-0001** Primary Programming Language](adr-0001-primary-programming-language.md)
-* [**ADR-0002** Linting and Formatting Tools](adr-0002-linting-and-formatting-tools.md)
-* [**ADR-0003** Quality and Testing Tools](adr-0003-quality-and-testing-tools.md)
-* [**ADR-0004** Release Management](adr-0004-release-management.md)
-* [**ADR-0005** Security Vulnerability Scanning Tools](adr-0005-security-vulnerability-scanning-tools.md)
-* [**ADR-0006** Supply Chain Security and License Compliance](adr-0006-supply-chain-security-and-license-compliance.md)
-* [**ADR-0008** Package Management and Documentation](adr-0008-package-management-and-documentation.md)
-* [**ADR-0009** Workspace Management](adr-0009-workspace-management.md)
-* [**ADR-0012** Documentation Style](adr-0012-doc-style.md)
+* [[ADR‐0001:-Primary-Programming-Language]]
+* [[ADR‐0002:-Linting-and-Formatting-Standards]]
+* [[ADR‐0003:-Quality-and-Testing-Standards]]
+* [[ADR‐0004:-Release-Management]]
+* [[ADR‐0005:-Security-Vulnerability-Scanning-Tools]]
+* [[ADR‐0006:-Supply-Chain-Security-and-License-Compliance]]
+* [[ADR‐0008:-Package-Management-and-Documentation]]
+* [[ADR‐0009:-Workspace-Management]]
+* [[ADR‐0011:-Documentation-Style]]
 
 ## External References
 

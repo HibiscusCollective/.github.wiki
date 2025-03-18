@@ -127,8 +127,7 @@ NodeJS was considered for its strong GUI framework support and JavaScript ecosys
 
 ## More Information
 
-* [**ADR-0002** Linting and Formatting Standards](adr-0002-linting-and-formatting-standards.md)
-* [**ADR-0004** Release Management](adr-0004-release-management.md)
-* [**ADR-0008** Shared Package Management Strategy](adr-0008-package-management-and-documentation.md)
-* [**ADR-0009** Workspace Management](adr-0009-workspace-management.md)
-* [**ADR-0011** Installers](adr-0011-installers.md)
+* [[ADR‐0002: Linting and Formatting Standards]]
+* [[ADR‐0004: Release Management]]
+* [[ADR‐0008: Package Management and Documentation]]
+* [[ADR‐0009: Workspace Management]]
