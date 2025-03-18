@@ -1,6 +1,6 @@
 # Sections
 
-* [Code of Conduct](CODE_OF_CONDUCT.md)
+* [Code of Conduct](Code-of-Conduct.md)
 * [Contributing](CONTRIBUTING.md)
 * [Security](SECURITY.md)
 * [Governance](GOVERNANCE.md)
