@@ -21,5 +21,5 @@
 * [[ADR‐0007: Continuous Integration and Deployment]]
 * [[ADR‐0008: Package Management and Documentation]]
 * [[ADR‐0009: Workspace Management]]
-* [[ADR-0010: Code Signing and Distribution]]
-* [[ADR-0011: Documentation Style]]
+* [[ADR‐0010: Code Signing and Distribution]]
+* [[ADR‐0011: Documentation Style]]
