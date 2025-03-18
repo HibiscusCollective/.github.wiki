@@ -1,3 +1,5 @@
+# Decisions
+
 ## Policies
 
 * [Decision Making Process](./policies/POL-0001-decision-making-process.md)
